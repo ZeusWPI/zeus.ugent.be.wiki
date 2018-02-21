@@ -1,6 +1,4 @@
-## Events
-
-Events can be fetched from facebook using `nanoc fetch [facebook event id]`. A file named `.fb_token` containing an app token for facebook must be present.
+# Events
 
 ## Events
 
@@ -51,3 +49,8 @@ If there's a series of events (for example summer code nights) these can be grou
 | :banner      | URL    | no       |
 
 Other `.md` files made in that folder are sub-events which need to fit the [metadata description listed earlier](#metadata)
+
+
+## Event fetcher
+
+Events can be fetched from facebook using `nanoc fetch [facebook event id]`. A file named `.fb_token` containing an app token for facebook must be present.

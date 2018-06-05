@@ -38,7 +38,7 @@ Every event is a `.md` file with the following metadata tags:
 | :image       | URL    | no       |
 
 
-### Grouped events
+### Grouped events (NOT IMPLEMENTED!)
 
 If there's a series of events (for example summer code nights) these can be grouped by creating a folder containing a `main.md`, which will need the following metadata:
 
